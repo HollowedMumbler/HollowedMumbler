@@ -1,7 +1,5 @@
 Working on something private..
 
-Project Manager in Navra - A startup for an AI assisted buddy for hosting hangouts!
-
 Looking for opportunities to grow. 
 
 <!--
